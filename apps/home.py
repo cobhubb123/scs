@@ -22,6 +22,9 @@
 # ---------------------------------------------------------------------------
 
 APPS = [
+    {"id": "mvc_basics", "label": "MVC Basics",
+     "description": "Control theory with a flying drone",
+     "app": "mvc_basics"},    
     {"id": "drone_control_theory", "label": "Drone Control Theory",
      "description": "Control theory with a flying drone",
      "app": "drone_control_theory"},
@@ -69,7 +72,7 @@ THEME_CONFIG = {
 }
 
 # Default loaded app. Must be one of the ids in APPS above.
-DEFAULT_APP = "drone_control_theory"
+DEFAULT_APP = "mvc_basics"
 
 HOME_TITLE = "SCS Home"
 
